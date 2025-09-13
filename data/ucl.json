@@ -1,0 +1,362 @@
+[
+  {
+    "id": "50051",
+    "name": "Real Madrid",
+    "fullName": "Real Madrid C.F.",
+    "shortName": "RMA",
+    "association": "ESP",
+    "pot": 1,
+    "entry": "2nd",
+    "uefaRanking": 1
+  },
+  {
+    "id": "52919",
+    "name": "Man City",
+    "fullName": "Manchester City",
+    "shortName": "MCI",
+    "association": "ENG",
+    "pot": 1,
+    "entry": "3rd",
+    "uefaRanking": 2
+  },
+  {
+    "id": "50037",
+    "name": "Bayern München",
+    "fullName": "FC Bayern München",
+    "shortName": "BAY",
+    "association": "GER",
+    "pot": 1,
+    "entry": "1st",
+    "uefaRanking": 3
+  },
+  {
+    "id": "7889",
+    "name": "Liverpool",
+    "fullName": "Liverpool FC",
+    "shortName": "LIV",
+    "association": "ENG",
+    "pot": 1,
+    "entry": "1st",
+    "uefaRanking": 4
+  },
+  {
+    "id": "52747",
+    "name": "Paris",
+    "fullName": "Paris Saint-Germain",
+    "shortName": "PSG",
+    "association": "FRA",
+    "pot": 1,
+    "entry": "UCL-TH",
+    "uefaRanking": 5
+  },
+  {
+    "id": "50138",
+    "name": "Inter",
+    "fullName": "FC Internazionale Milano",
+    "shortName": "INT",
+    "association": "ITA",
+    "pot": 1,
+    "entry": "2nd",
+    "uefaRanking": 6
+  },
+  {
+    "id": "52914",
+    "name": "Chelsea",
+    "fullName": "Chelsea FC",
+    "shortName": "CHE",
+    "association": "ENG",
+    "pot": 1,
+    "entry": "4th",
+    "uefaRanking": 7
+  },
+  {
+    "id": "52758",
+    "name": "B. Dortmund",
+    "fullName": "Borussia Dortmund",
+    "shortName": "DOR",
+    "association": "GER",
+    "pot": 1,
+    "entry": "3rd",
+    "uefaRanking": 8
+  },
+  {
+    "id": "50137",
+    "name": "Roma",
+    "fullName": "AS Roma",
+    "shortName": "ROM",
+    "association": "ITA",
+    "pot": 1,
+    "entry": "4th",
+    "uefaRanking": 9
+  },
+  {
+    "id": "50080",
+    "name": "Barcelona",
+    "fullName": "FC Barcelona",
+    "shortName": "BAR",
+    "association": "ESP",
+    "pot": 2,
+    "entry": "1st",
+    "uefaRanking": 10
+  },
+  {
+    "id": "52682",
+    "name": "Man Utd",
+    "fullName": "Manchester United",
+    "shortName": "MUN",
+    "association": "ENG",
+    "pot": 2,
+    "entry": "UEL-TH",
+    "uefaRanking": 11
+  },
+  {
+    "id": "52280",
+    "name": "Arsenal",
+    "fullName": "Arsenal FC",
+    "shortName": "ARS",
+    "association": "ENG",
+    "pot": 2,
+    "entry": "2nd",
+    "uefaRanking": 12
+  },
+  {
+    "id": "50109",
+    "name": "Leverkusen",
+    "fullName": "Bayer 04 Leverkusen",
+    "shortName": "LEV",
+    "association": "GER",
+    "pot": 2,
+    "entry": "2nd",
+    "uefaRanking": 13
+  },
+  {
+    "id": "50124",
+    "name": "Atleti",
+    "fullName": "Atlético de Madrid",
+    "shortName": "ATM",
+    "association": "ESP",
+    "pot": 2,
+    "entry": "3rd",
+    "uefaRanking": 14
+  },
+  {
+    "id": "50147",
+    "name": "Benfica",
+    "fullName": "SL Benfica",
+    "shortName": "BEN",
+    "association": "POR",
+    "pot": 2,
+    "entry": "UCL-PO (L) W",
+    "uefaRanking": 15
+  },
+  {
+    "id": "50139",
+    "name": "Juventus",
+    "fullName": "Juventus",
+    "shortName": "JUV",
+    "association": "ITA",
+    "pot": 2,
+    "entry": "3rd",
+    "uefaRanking": 22
+  },
+  {
+    "id": "50043",
+    "name": "Club Brugge",
+    "fullName": "Club Brugge KV",
+    "shortName": "BRU",
+    "association": "BEL",
+    "pot": 2,
+    "entry": "1st",
+    "uefaRanking": 24
+  },
+  {
+    "id": "52749",
+    "name": "Feyenoord",
+    "fullName": "Feyenoord",
+    "shortName": "FEY",
+    "association": "NED",
+    "pot": 2,
+    "entry": "UCL-PO (L) W",
+    "uefaRanking": 26
+  },
+  {
+    "id": "50062",
+    "name": "PSV",
+    "fullName": "PSV Eindhoven",
+    "shortName": "PSV",
+    "association": "NED",
+    "pot": 3,
+    "entry": "1st",
+    "uefaRanking": 28
+  },
+  {
+    "id": "50143",
+    "name": "Ajax",
+    "fullName": "AFC Ajax",
+    "shortName": "AJA",
+    "association": "NED",
+    "pot": 3,
+    "entry": "2nd",
+    "uefaRanking": 30
+  },
+  {
+    "id": "50136",
+    "name": "Napoli",
+    "fullName": "SSC Napoli",
+    "shortName": "NAP",
+    "association": "ITA",
+    "pot": 3,
+    "entry": "1st",
+    "uefaRanking": 34
+  },
+  {
+    "id": "50149",
+    "name": "Sporting CP",
+    "fullName": "Sporting Clube de Portugal",
+    "shortName": "SCP",
+    "association": "POR",
+    "pot": 3,
+    "entry": "1st",
+    "uefaRanking": 35
+  },
+  {
+    "id": "52707",
+    "name": "Shakhtar",
+    "fullName": "FC Shakhtar Donetsk",
+    "shortName": "SHA",
+    "association": "UKR",
+    "pot": 3,
+    "entry": "UCL-PO (L) W",
+    "uefaRanking": 41
+  },
+  {
+    "id": "52748",
+    "name": "Marseille",
+    "fullName": "Olympique de Marseille",
+    "shortName": "MAR",
+    "association": "FRA",
+    "pot": 3,
+    "entry": "2nd",
+    "uefaRanking": 45
+  },
+  {
+    "id": "52709",
+    "name": "Copenhagen",
+    "fullName": "F.C. Copenhagen",
+    "shortName": "COP",
+    "association": "DEN",
+    "pot": 3,
+    "entry": "UCL-PO (C) W",
+    "uefaRanking": 49
+  },
+  {
+    "id": "50067",
+    "name": "Galatasaray",
+    "fullName": "Galatasaray A.Ş.",
+    "shortName": "GAL",
+    "association": "TUR",
+    "pot": 3,
+    "entry": "1st",
+    "uefaRanking": 58
+  },
+  {
+    "id": "50050",
+    "name": "Celtic",
+    "fullName": "Celtic FC",
+    "shortName": "CEL",
+    "association": "SCO",
+    "pot": 3,
+    "entry": "UCL-PO (C) W",
+    "uefaRanking": 59
+  },
+  {
+    "id": "50125",
+    "name": "Athletic Club",
+    "fullName": "Athletic Club",
+    "shortName": "ATH",
+    "association": "ESP",
+    "pot": 4,
+    "entry": "UCL-PO (L) W",
+    "uefaRanking": 75
+  },
+  {
+    "id": "59324",
+    "name": "Newcastle",
+    "fullName": "Newcastle United FC",
+    "shortName": "NEW",
+    "association": "ENG",
+    "pot": 4,
+    "entry": "4th",
+    "uefaRanking": 79
+  },
+  {
+    "id": "50162",
+    "name": "Partizan",
+    "fullName": "FK Partizan Beograd",
+    "shortName": "PAR",
+    "association": "SRB",
+    "pot": 4,
+    "entry": "UCL-PO (L) W",
+    "uefaRanking": 85
+  },
+  {
+    "id": "69606",
+    "name": "Sheriff",
+    "fullName": "FC Sheriff Tiraspol",
+    "shortName": "SHE",
+    "association": "MDA",
+    "pot": 4,
+    "entry": "UCL-PO (L) W",
+    "uefaRanking": 88
+  },
+  {
+    "id": "50068",
+    "name": "Spartak Moskva",
+    "fullName": "FC Spartak Moskva",
+    "shortName": "SPA",
+    "association": "RUS",
+    "pot": 4,
+    "entry": "UCL-PO (C) W",
+    "uefaRanking": 137
+  },
+  {
+    "id": "2609532",
+    "name": "Pafos",
+    "fullName": "Pafos FC",
+    "shortName": "PAF",
+    "association": "CYP",
+    "pot": 4,
+    "entry": "UCL-PO (C) W",
+    "uefaRanking": 144
+  },
+  {
+    "id": "51886",
+    "name": "Baník Ostrava",
+    "fullName": "FC Baník Ostrava",
+    "shortName": "BAN",
+    "association": "CZE",
+    "pot": 4,
+    "entry": "UCL-PO (C) W",
+    "uefaRanking": 168
+  },
+  {
+    "id": "79970",
+    "name": "Kairat Almaty",
+    "fullName": "FC Kairat Almaty",
+    "shortName": "KAI",
+    "association": "KAZ",
+    "pot": 4,
+    "entry": "1st",
+    "uefaRanking": 266
+  },
+  {
+    "id": "2602511",
+    "name": "Ilves",
+    "fullName": "Ilves Tampere",
+    "shortName": "ILV",
+    "association": "FIN",
+    "pot": 4,
+    "entry": "UCL-PO (C) W",
+    "uefaRanking": 348
+  }
+]
