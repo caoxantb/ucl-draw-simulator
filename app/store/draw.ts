@@ -86,22 +86,28 @@ const teamsAtom = atomWithStorage<{
 );
 
 const defaultList = LinkedList.fromArray(["/pot/1"]);
+const isBrowser = typeof window !== "undefined";
 
 const pathsAtom = atomWithStorage<LinkedList<string>>(
   "paths",
-  LinkedList.fromArray(["/pot/1"]),
+  defaultList,
   {
     getItem: (key: string) => {
+      if (!isBrowser) return defaultList;
       const raw = localStorage.getItem(key);
-      if (!raw) return defaultList.clone();
+      if (!raw) return defaultList;
       const arr = JSON.parse(raw);
       return LinkedList.fromArray<string>(arr);
     },
     setItem: (key: string, list: LinkedList<string>) => {
-      localStorage.setItem(key, JSON.stringify(list.toArray()));
+      if (isBrowser) {
+        localStorage.setItem(key, JSON.stringify(list.toArray()));
+      }
     },
     removeItem: (key: string) => {
-      localStorage.removeItem(key);
+      if (isBrowser) {
+        localStorage.removeItem(key);
+      }
     },
   },
   { getOnInit: true }
