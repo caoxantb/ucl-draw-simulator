@@ -1,0 +1,1539 @@
+{
+  "1": [
+    {
+      "id": "50051",
+      "name": "Real Madrid",
+      "fullName": "Real Madrid C.F.",
+      "shortName": "RMA",
+      "association": "ESP",
+      "pot": 1,
+      "entry": "2nd",
+      "uefaRanking": 1,
+      "homeOpponents": {
+        "1": "Roma",
+        "2": "Arsenal",
+        "3": "PSV",
+        "4": "Spartak Moskva"
+      },
+      "awayOpponents": {
+        "1": "B. Dortmund",
+        "2": "Club Brugge",
+        "3": "Ajax",
+        "4": "Newcastle"
+      },
+      "assocCount": {
+        "ITA": 1,
+        "GER": 1,
+        "ENG": 2,
+        "BEL": 1,
+        "NED": 2,
+        "RUS": 1
+      },
+      "possibleHomeOpponents": {
+        "1": [],
+        "2": [],
+        "3": [],
+        "4": []
+      },
+      "possibleAwayOpponents": {
+        "1": [],
+        "2": [],
+        "3": [],
+        "4": []
+      }
+    },
+    {
+      "id": "52919",
+      "name": "Man City",
+      "fullName": "Manchester City",
+      "shortName": "MCI",
+      "association": "ENG",
+      "pot": 1,
+      "entry": "3rd",
+      "uefaRanking": 2,
+      "homeOpponents": {
+        "1": "Inter",
+        "2": "Atleti",
+        "3": "Sporting CP",
+        "4": "Athletic Club"
+      },
+      "awayOpponents": {
+        "1": "Paris",
+        "2": "Juventus",
+        "3": "PSV",
+        "4": "Kairat Almaty"
+      },
+      "assocCount": {
+        "FRA": 1,
+        "ITA": 2,
+        "ESP": 2,
+        "POR": 1,
+        "NED": 1,
+        "KAZ": 1
+      },
+      "possibleHomeOpponents": {
+        "1": [],
+        "2": [],
+        "3": [],
+        "4": []
+      },
+      "possibleAwayOpponents": {
+        "1": [],
+        "2": [],
+        "3": [],
+        "4": []
+      }
+    },
+    {
+      "id": "50037",
+      "name": "Bayern München",
+      "fullName": "FC Bayern München",
+      "shortName": "BAY",
+      "association": "GER",
+      "pot": 1,
+      "entry": "1st",
+      "uefaRanking": 3,
+      "homeOpponents": {
+        "1": "Paris",
+        "2": "Man Utd",
+        "3": "Copenhagen",
+        "4": "Ilves"
+      },
+      "awayOpponents": {
+        "1": "Liverpool",
+        "2": "Benfica",
+        "3": "Sporting CP",
+        "4": "Partizan"
+      },
+      "assocCount": {
+        "ENG": 2,
+        "FRA": 1,
+        "POR": 2,
+        "DEN": 1,
+        "FIN": 1,
+        "SRB": 1
+      },
+      "possibleHomeOpponents": {
+        "1": [],
+        "2": [],
+        "3": [],
+        "4": []
+      },
+      "possibleAwayOpponents": {
+        "1": [],
+        "2": [],
+        "3": [],
+        "4": []
+      }
+    },
+    {
+      "id": "7889",
+      "name": "Liverpool",
+      "fullName": "Liverpool FC",
+      "shortName": "LIV",
+      "association": "ENG",
+      "pot": 1,
+      "entry": "1st",
+      "uefaRanking": 4,
+      "homeOpponents": {
+        "1": "Bayern München",
+        "2": "Juventus",
+        "3": "Ajax",
+        "4": "Kairat Almaty"
+      },
+      "awayOpponents": {
+        "1": "Inter",
+        "2": "Barcelona",
+        "3": "Galatasaray",
+        "4": "Athletic Club"
+      },
+      "assocCount": {
+        "GER": 1,
+        "ITA": 2,
+        "ESP": 2,
+        "NED": 1,
+        "TUR": 1,
+        "KAZ": 1
+      },
+      "possibleHomeOpponents": {
+        "1": [],
+        "2": [],
+        "3": [],
+        "4": []
+      },
+      "possibleAwayOpponents": {
+        "1": [],
+        "2": [],
+        "3": [],
+        "4": []
+      }
+    },
+    {
+      "id": "52747",
+      "name": "Paris",
+      "fullName": "Paris Saint-Germain",
+      "shortName": "PSG",
+      "association": "FRA",
+      "pot": 1,
+      "entry": "UCL-TH",
+      "uefaRanking": 5,
+      "homeOpponents": {
+        "1": "Man City",
+        "2": "Feyenoord",
+        "3": "Shakhtar",
+        "4": "Sheriff"
+      },
+      "awayOpponents": {
+        "1": "Bayern München",
+        "2": "Arsenal",
+        "3": "Napoli",
+        "4": "Ilves"
+      },
+      "assocCount": {
+        "ENG": 2,
+        "GER": 1,
+        "NED": 1,
+        "UKR": 1,
+        "ITA": 1,
+        "MDA": 1,
+        "FIN": 1
+      },
+      "possibleHomeOpponents": {
+        "1": [],
+        "2": [],
+        "3": [],
+        "4": []
+      },
+      "possibleAwayOpponents": {
+        "1": [],
+        "2": [],
+        "3": [],
+        "4": []
+      }
+    },
+    {
+      "id": "50138",
+      "name": "Inter",
+      "fullName": "FC Internazionale Milano",
+      "shortName": "INT",
+      "association": "ITA",
+      "pot": 1,
+      "entry": "2nd",
+      "uefaRanking": 6,
+      "homeOpponents": {
+        "1": "Liverpool",
+        "2": "Barcelona",
+        "3": "Marseille",
+        "4": "Partizan"
+      },
+      "awayOpponents": {
+        "1": "Man City",
+        "2": "Atleti",
+        "3": "Copenhagen",
+        "4": "Pafos"
+      },
+      "assocCount": {
+        "ENG": 2,
+        "ESP": 2,
+        "FRA": 1,
+        "DEN": 1,
+        "SRB": 1,
+        "CYP": 1
+      },
+      "possibleHomeOpponents": {
+        "1": [],
+        "2": [],
+        "3": [],
+        "4": []
+      },
+      "possibleAwayOpponents": {
+        "1": [],
+        "2": [],
+        "3": [],
+        "4": []
+      }
+    },
+    {
+      "id": "52914",
+      "name": "Chelsea",
+      "fullName": "Chelsea FC",
+      "shortName": "CHE",
+      "association": "ENG",
+      "pot": 1,
+      "entry": "4th",
+      "uefaRanking": 7,
+      "homeOpponents": {
+        "1": "B. Dortmund",
+        "2": "Leverkusen",
+        "3": "Celtic",
+        "4": "Pafos"
+      },
+      "awayOpponents": {
+        "1": "Roma",
+        "2": "Feyenoord",
+        "3": "Marseille",
+        "4": "Spartak Moskva"
+      },
+      "assocCount": {
+        "ITA": 1,
+        "GER": 2,
+        "NED": 1,
+        "SCO": 1,
+        "FRA": 1,
+        "CYP": 1,
+        "RUS": 1
+      },
+      "possibleHomeOpponents": {
+        "1": [],
+        "2": [],
+        "3": [],
+        "4": []
+      },
+      "possibleAwayOpponents": {
+        "1": [],
+        "2": [],
+        "3": [],
+        "4": []
+      }
+    },
+    {
+      "id": "52758",
+      "name": "B. Dortmund",
+      "fullName": "Borussia Dortmund",
+      "shortName": "DOR",
+      "association": "GER",
+      "pot": 1,
+      "entry": "3rd",
+      "uefaRanking": 8,
+      "homeOpponents": {
+        "1": "Real Madrid",
+        "2": "Club Brugge",
+        "3": "Napoli",
+        "4": "Baník Ostrava"
+      },
+      "awayOpponents": {
+        "1": "Chelsea",
+        "2": "Man Utd",
+        "3": "Shakhtar",
+        "4": "Sheriff"
+      },
+      "assocCount": {
+        "ENG": 2,
+        "ESP": 1,
+        "BEL": 1,
+        "ITA": 1,
+        "UKR": 1,
+        "CZE": 1,
+        "MDA": 1
+      },
+      "possibleHomeOpponents": {
+        "1": [],
+        "2": [],
+        "3": [],
+        "4": []
+      },
+      "possibleAwayOpponents": {
+        "1": [],
+        "2": [],
+        "3": [],
+        "4": []
+      }
+    },
+    {
+      "id": "50137",
+      "name": "Roma",
+      "fullName": "AS Roma",
+      "shortName": "ROM",
+      "association": "ITA",
+      "pot": 1,
+      "entry": "4th",
+      "uefaRanking": 9,
+      "homeOpponents": {
+        "1": "Chelsea",
+        "2": "Benfica",
+        "3": "Galatasaray",
+        "4": "Newcastle"
+      },
+      "awayOpponents": {
+        "1": "Real Madrid",
+        "2": "Leverkusen",
+        "3": "Celtic",
+        "4": "Baník Ostrava"
+      },
+      "assocCount": {
+        "ENG": 2,
+        "ESP": 1,
+        "POR": 1,
+        "GER": 1,
+        "TUR": 1,
+        "SCO": 1,
+        "CZE": 1
+      },
+      "possibleHomeOpponents": {
+        "1": [],
+        "2": [],
+        "3": [],
+        "4": []
+      },
+      "possibleAwayOpponents": {
+        "1": [],
+        "2": [],
+        "3": [],
+        "4": []
+      }
+    }
+  ],
+  "2": [
+    {
+      "id": "50080",
+      "name": "Barcelona",
+      "fullName": "FC Barcelona",
+      "shortName": "BAR",
+      "association": "ESP",
+      "pot": 2,
+      "entry": "1st",
+      "uefaRanking": 10,
+      "homeOpponents": {
+        "1": "Liverpool",
+        "2": "Club Brugge",
+        "3": "Napoli",
+        "4": "Partizan"
+      },
+      "awayOpponents": {
+        "1": "Inter",
+        "2": "Man Utd",
+        "3": "Shakhtar",
+        "4": "Sheriff"
+      },
+      "assocCount": {
+        "ITA": 2,
+        "ENG": 2,
+        "BEL": 1,
+        "UKR": 1,
+        "SRB": 1,
+        "MDA": 1
+      },
+      "possibleHomeOpponents": {
+        "1": [],
+        "2": [],
+        "3": [],
+        "4": []
+      },
+      "possibleAwayOpponents": {
+        "1": [],
+        "2": [],
+        "3": [],
+        "4": []
+      }
+    },
+    {
+      "id": "52682",
+      "name": "Man Utd",
+      "fullName": "Manchester United",
+      "shortName": "MUN",
+      "association": "ENG",
+      "pot": 2,
+      "entry": "UEL-TH",
+      "uefaRanking": 11,
+      "homeOpponents": {
+        "1": "B. Dortmund",
+        "2": "Barcelona",
+        "3": "Galatasaray",
+        "4": "Pafos"
+      },
+      "awayOpponents": {
+        "1": "Bayern München",
+        "2": "Benfica",
+        "3": "Ajax",
+        "4": "Ilves"
+      },
+      "assocCount": {
+        "GER": 2,
+        "ESP": 1,
+        "POR": 1,
+        "TUR": 1,
+        "NED": 1,
+        "CYP": 1,
+        "FIN": 1
+      },
+      "possibleHomeOpponents": {
+        "1": [],
+        "2": [],
+        "3": [],
+        "4": []
+      },
+      "possibleAwayOpponents": {
+        "1": [],
+        "2": [],
+        "3": [],
+        "4": []
+      }
+    },
+    {
+      "id": "52280",
+      "name": "Arsenal",
+      "fullName": "Arsenal FC",
+      "shortName": "ARS",
+      "association": "ENG",
+      "pot": 2,
+      "entry": "2nd",
+      "uefaRanking": 12,
+      "homeOpponents": {
+        "1": "Paris",
+        "2": "Leverkusen",
+        "3": "PSV",
+        "4": "Sheriff"
+      },
+      "awayOpponents": {
+        "1": "Real Madrid",
+        "2": "Atleti",
+        "3": "Marseille",
+        "4": "Partizan"
+      },
+      "assocCount": {
+        "ESP": 2,
+        "FRA": 2,
+        "GER": 1,
+        "NED": 1,
+        "MDA": 1,
+        "SRB": 1
+      },
+      "possibleHomeOpponents": {
+        "1": [],
+        "2": [],
+        "3": [],
+        "4": []
+      },
+      "possibleAwayOpponents": {
+        "1": [],
+        "2": [],
+        "3": [],
+        "4": []
+      }
+    },
+    {
+      "id": "50109",
+      "name": "Leverkusen",
+      "fullName": "Bayer 04 Leverkusen",
+      "shortName": "LEV",
+      "association": "GER",
+      "pot": 2,
+      "entry": "2nd",
+      "uefaRanking": 13,
+      "homeOpponents": {
+        "1": "Roma",
+        "2": "Feyenoord",
+        "3": "Shakhtar",
+        "4": "Kairat Almaty"
+      },
+      "awayOpponents": {
+        "1": "Chelsea",
+        "2": "Arsenal",
+        "3": "Napoli",
+        "4": "Baník Ostrava"
+      },
+      "assocCount": {
+        "ENG": 2,
+        "ITA": 2,
+        "NED": 1,
+        "UKR": 1,
+        "KAZ": 1,
+        "CZE": 1
+      },
+      "possibleHomeOpponents": {
+        "1": [],
+        "2": [],
+        "3": [],
+        "4": []
+      },
+      "possibleAwayOpponents": {
+        "1": [],
+        "2": [],
+        "3": [],
+        "4": []
+      }
+    },
+    {
+      "id": "50124",
+      "name": "Atleti",
+      "fullName": "Atlético de Madrid",
+      "shortName": "ATM",
+      "association": "ESP",
+      "pot": 2,
+      "entry": "3rd",
+      "uefaRanking": 14,
+      "homeOpponents": {
+        "1": "Inter",
+        "2": "Arsenal",
+        "3": "Ajax",
+        "4": "Baník Ostrava"
+      },
+      "awayOpponents": {
+        "1": "Man City",
+        "2": "Juventus",
+        "3": "Copenhagen",
+        "4": "Spartak Moskva"
+      },
+      "assocCount": {
+        "ENG": 2,
+        "ITA": 2,
+        "NED": 1,
+        "DEN": 1,
+        "CZE": 1,
+        "RUS": 1
+      },
+      "possibleHomeOpponents": {
+        "1": [],
+        "2": [],
+        "3": [],
+        "4": []
+      },
+      "possibleAwayOpponents": {
+        "1": [],
+        "2": [],
+        "3": [],
+        "4": []
+      }
+    },
+    {
+      "id": "50147",
+      "name": "Benfica",
+      "fullName": "SL Benfica",
+      "shortName": "BEN",
+      "association": "POR",
+      "pot": 2,
+      "entry": "UCL-PO (L) W",
+      "uefaRanking": 15,
+      "homeOpponents": {
+        "1": "Bayern München",
+        "2": "Man Utd",
+        "3": "Copenhagen",
+        "4": "Athletic Club"
+      },
+      "awayOpponents": {
+        "1": "Roma",
+        "2": "Club Brugge",
+        "3": "Celtic",
+        "4": "Kairat Almaty"
+      },
+      "assocCount": {
+        "ITA": 1,
+        "GER": 1,
+        "BEL": 1,
+        "ENG": 1,
+        "DEN": 1,
+        "SCO": 1,
+        "ESP": 1,
+        "KAZ": 1
+      },
+      "possibleHomeOpponents": {
+        "1": [],
+        "2": [],
+        "3": [],
+        "4": []
+      },
+      "possibleAwayOpponents": {
+        "1": [],
+        "2": [],
+        "3": [],
+        "4": []
+      }
+    },
+    {
+      "id": "50139",
+      "name": "Juventus",
+      "fullName": "Juventus",
+      "shortName": "JUV",
+      "association": "ITA",
+      "pot": 2,
+      "entry": "3rd",
+      "uefaRanking": 22,
+      "homeOpponents": {
+        "1": "Man City",
+        "2": "Atleti",
+        "3": "Marseille",
+        "4": "Ilves"
+      },
+      "awayOpponents": {
+        "1": "Liverpool",
+        "2": "Feyenoord",
+        "3": "Sporting CP",
+        "4": "Pafos"
+      },
+      "assocCount": {
+        "ENG": 2,
+        "NED": 1,
+        "ESP": 1,
+        "FRA": 1,
+        "POR": 1,
+        "FIN": 1,
+        "CYP": 1
+      },
+      "possibleHomeOpponents": {
+        "1": [],
+        "2": [],
+        "3": [],
+        "4": []
+      },
+      "possibleAwayOpponents": {
+        "1": [],
+        "2": [],
+        "3": [],
+        "4": []
+      }
+    },
+    {
+      "id": "50043",
+      "name": "Club Brugge",
+      "fullName": "Club Brugge KV",
+      "shortName": "BRU",
+      "association": "BEL",
+      "pot": 2,
+      "entry": "1st",
+      "uefaRanking": 24,
+      "homeOpponents": {
+        "1": "Real Madrid",
+        "2": "Benfica",
+        "3": "Sporting CP",
+        "4": "Spartak Moskva"
+      },
+      "awayOpponents": {
+        "1": "B. Dortmund",
+        "2": "Barcelona",
+        "3": "PSV",
+        "4": "Newcastle"
+      },
+      "assocCount": {
+        "GER": 1,
+        "ESP": 2,
+        "POR": 2,
+        "NED": 1,
+        "RUS": 1,
+        "ENG": 1
+      },
+      "possibleHomeOpponents": {
+        "1": [],
+        "2": [],
+        "3": [],
+        "4": []
+      },
+      "possibleAwayOpponents": {
+        "1": [],
+        "2": [],
+        "3": [],
+        "4": []
+      }
+    },
+    {
+      "id": "52749",
+      "name": "Feyenoord",
+      "fullName": "Feyenoord",
+      "shortName": "FEY",
+      "association": "NED",
+      "pot": 2,
+      "entry": "UCL-PO (L) W",
+      "uefaRanking": 26,
+      "homeOpponents": {
+        "1": "Chelsea",
+        "2": "Juventus",
+        "3": "Celtic",
+        "4": "Newcastle"
+      },
+      "awayOpponents": {
+        "1": "Paris",
+        "2": "Leverkusen",
+        "3": "Galatasaray",
+        "4": "Athletic Club"
+      },
+      "assocCount": {
+        "FRA": 1,
+        "ENG": 2,
+        "GER": 1,
+        "ITA": 1,
+        "SCO": 1,
+        "TUR": 1,
+        "ESP": 1
+      },
+      "possibleHomeOpponents": {
+        "1": [],
+        "2": [],
+        "3": [],
+        "4": []
+      },
+      "possibleAwayOpponents": {
+        "1": [],
+        "2": [],
+        "3": [],
+        "4": []
+      }
+    }
+  ],
+  "3": [
+    {
+      "id": "50062",
+      "name": "PSV",
+      "fullName": "PSV Eindhoven",
+      "shortName": "PSV",
+      "association": "NED",
+      "pot": 3,
+      "entry": "1st",
+      "uefaRanking": 28,
+      "homeOpponents": {
+        "1": "Man City",
+        "2": "Club Brugge",
+        "3": "Copenhagen",
+        "4": "Kairat Almaty"
+      },
+      "awayOpponents": {
+        "1": "Real Madrid",
+        "2": "Arsenal",
+        "3": "Galatasaray",
+        "4": "Athletic Club"
+      },
+      "assocCount": {
+        "ESP": 2,
+        "ENG": 2,
+        "BEL": 1,
+        "TUR": 1,
+        "DEN": 1,
+        "KAZ": 1
+      },
+      "possibleHomeOpponents": {
+        "1": [],
+        "2": [],
+        "3": [],
+        "4": []
+      },
+      "possibleAwayOpponents": {
+        "1": [],
+        "2": [],
+        "3": [],
+        "4": []
+      }
+    },
+    {
+      "id": "50143",
+      "name": "Ajax",
+      "fullName": "AFC Ajax",
+      "shortName": "AJA",
+      "association": "NED",
+      "pot": 3,
+      "entry": "2nd",
+      "uefaRanking": 30,
+      "homeOpponents": {
+        "1": "Real Madrid",
+        "2": "Man Utd",
+        "3": "Shakhtar",
+        "4": "Pafos"
+      },
+      "awayOpponents": {
+        "1": "Liverpool",
+        "2": "Atleti",
+        "3": "Copenhagen",
+        "4": "Spartak Moskva"
+      },
+      "assocCount": {
+        "ENG": 2,
+        "ESP": 2,
+        "UKR": 1,
+        "DEN": 1,
+        "CYP": 1,
+        "RUS": 1
+      },
+      "possibleHomeOpponents": {
+        "1": [],
+        "2": [],
+        "3": [],
+        "4": []
+      },
+      "possibleAwayOpponents": {
+        "1": [],
+        "2": [],
+        "3": [],
+        "4": []
+      }
+    },
+    {
+      "id": "50136",
+      "name": "Napoli",
+      "fullName": "SSC Napoli",
+      "shortName": "NAP",
+      "association": "ITA",
+      "pot": 3,
+      "entry": "1st",
+      "uefaRanking": 34,
+      "homeOpponents": {
+        "1": "Paris",
+        "2": "Leverkusen",
+        "3": "Sporting CP",
+        "4": "Baník Ostrava"
+      },
+      "awayOpponents": {
+        "1": "B. Dortmund",
+        "2": "Barcelona",
+        "3": "Celtic",
+        "4": "Ilves"
+      },
+      "assocCount": {
+        "GER": 2,
+        "FRA": 1,
+        "ESP": 1,
+        "SCO": 1,
+        "POR": 1,
+        "CZE": 1,
+        "FIN": 1
+      },
+      "possibleHomeOpponents": {
+        "1": [],
+        "2": [],
+        "3": [],
+        "4": []
+      },
+      "possibleAwayOpponents": {
+        "1": [],
+        "2": [],
+        "3": [],
+        "4": []
+      }
+    },
+    {
+      "id": "50149",
+      "name": "Sporting CP",
+      "fullName": "Sporting Clube de Portugal",
+      "shortName": "SCP",
+      "association": "POR",
+      "pot": 3,
+      "entry": "1st",
+      "uefaRanking": 35,
+      "homeOpponents": {
+        "1": "Bayern München",
+        "2": "Juventus",
+        "3": "Marseille",
+        "4": "Newcastle"
+      },
+      "awayOpponents": {
+        "1": "Man City",
+        "2": "Club Brugge",
+        "3": "Napoli",
+        "4": "Baník Ostrava"
+      },
+      "assocCount": {
+        "ENG": 2,
+        "GER": 1,
+        "BEL": 1,
+        "ITA": 2,
+        "FRA": 1,
+        "CZE": 1
+      },
+      "possibleHomeOpponents": {
+        "1": [],
+        "2": [],
+        "3": [],
+        "4": []
+      },
+      "possibleAwayOpponents": {
+        "1": [],
+        "2": [],
+        "3": [],
+        "4": []
+      }
+    },
+    {
+      "id": "52707",
+      "name": "Shakhtar",
+      "fullName": "FC Shakhtar Donetsk",
+      "shortName": "SHA",
+      "association": "UKR",
+      "pot": 3,
+      "entry": "UCL-PO (L) W",
+      "uefaRanking": 41,
+      "homeOpponents": {
+        "1": "B. Dortmund",
+        "2": "Barcelona",
+        "3": "Galatasaray",
+        "4": "Athletic Club"
+      },
+      "awayOpponents": {
+        "1": "Paris",
+        "2": "Leverkusen",
+        "3": "Ajax",
+        "4": "Sheriff"
+      },
+      "assocCount": {
+        "FRA": 1,
+        "GER": 2,
+        "ESP": 2,
+        "NED": 1,
+        "TUR": 1,
+        "MDA": 1
+      },
+      "possibleHomeOpponents": {
+        "1": [],
+        "2": [],
+        "3": [],
+        "4": []
+      },
+      "possibleAwayOpponents": {
+        "1": [],
+        "2": [],
+        "3": [],
+        "4": []
+      }
+    },
+    {
+      "id": "52748",
+      "name": "Marseille",
+      "fullName": "Olympique de Marseille",
+      "shortName": "MAR",
+      "association": "FRA",
+      "pot": 3,
+      "entry": "2nd",
+      "uefaRanking": 45,
+      "homeOpponents": {
+        "1": "Chelsea",
+        "2": "Arsenal",
+        "3": "Celtic",
+        "4": "Sheriff"
+      },
+      "awayOpponents": {
+        "1": "Inter",
+        "2": "Juventus",
+        "3": "Sporting CP",
+        "4": "Kairat Almaty"
+      },
+      "assocCount": {
+        "ITA": 2,
+        "ENG": 2,
+        "POR": 1,
+        "SCO": 1,
+        "MDA": 1,
+        "KAZ": 1
+      },
+      "possibleHomeOpponents": {
+        "1": [],
+        "2": [],
+        "3": [],
+        "4": []
+      },
+      "possibleAwayOpponents": {
+        "1": [],
+        "2": [],
+        "3": [],
+        "4": []
+      }
+    },
+    {
+      "id": "52709",
+      "name": "Copenhagen",
+      "fullName": "F.C. Copenhagen",
+      "shortName": "COP",
+      "association": "DEN",
+      "pot": 3,
+      "entry": "UCL-PO (C) W",
+      "uefaRanking": 49,
+      "homeOpponents": {
+        "1": "Inter",
+        "2": "Atleti",
+        "3": "Ajax",
+        "4": "Partizan"
+      },
+      "awayOpponents": {
+        "1": "Bayern München",
+        "2": "Benfica",
+        "3": "PSV",
+        "4": "Newcastle"
+      },
+      "assocCount": {
+        "GER": 1,
+        "ITA": 1,
+        "POR": 1,
+        "ESP": 1,
+        "NED": 2,
+        "SRB": 1,
+        "ENG": 1
+      },
+      "possibleHomeOpponents": {
+        "1": [],
+        "2": [],
+        "3": [],
+        "4": []
+      },
+      "possibleAwayOpponents": {
+        "1": [],
+        "2": [],
+        "3": [],
+        "4": []
+      }
+    },
+    {
+      "id": "50067",
+      "name": "Galatasaray",
+      "fullName": "Galatasaray A.Ş.",
+      "shortName": "GAL",
+      "association": "TUR",
+      "pot": 3,
+      "entry": "1st",
+      "uefaRanking": 58,
+      "homeOpponents": {
+        "1": "Liverpool",
+        "2": "Feyenoord",
+        "3": "PSV",
+        "4": "Ilves"
+      },
+      "awayOpponents": {
+        "1": "Roma",
+        "2": "Man Utd",
+        "3": "Shakhtar",
+        "4": "Partizan"
+      },
+      "assocCount": {
+        "ITA": 1,
+        "ENG": 2,
+        "NED": 2,
+        "UKR": 1,
+        "FIN": 1,
+        "SRB": 1
+      },
+      "possibleHomeOpponents": {
+        "1": [],
+        "2": [],
+        "3": [],
+        "4": []
+      },
+      "possibleAwayOpponents": {
+        "1": [],
+        "2": [],
+        "3": [],
+        "4": []
+      }
+    },
+    {
+      "id": "50050",
+      "name": "Celtic",
+      "fullName": "Celtic FC",
+      "shortName": "CEL",
+      "association": "SCO",
+      "pot": 3,
+      "entry": "UCL-PO (C) W",
+      "uefaRanking": 59,
+      "homeOpponents": {
+        "1": "Roma",
+        "2": "Benfica",
+        "3": "Napoli",
+        "4": "Spartak Moskva"
+      },
+      "awayOpponents": {
+        "1": "Chelsea",
+        "2": "Feyenoord",
+        "3": "Marseille",
+        "4": "Pafos"
+      },
+      "assocCount": {
+        "ENG": 1,
+        "ITA": 2,
+        "NED": 1,
+        "POR": 1,
+        "FRA": 1,
+        "RUS": 1,
+        "CYP": 1
+      },
+      "possibleHomeOpponents": {
+        "1": [],
+        "2": [],
+        "3": [],
+        "4": []
+      },
+      "possibleAwayOpponents": {
+        "1": [],
+        "2": [],
+        "3": [],
+        "4": []
+      }
+    }
+  ],
+  "4": [
+    {
+      "id": "50125",
+      "name": "Athletic Club",
+      "fullName": "Athletic Club",
+      "shortName": "ATH",
+      "association": "ESP",
+      "pot": 4,
+      "entry": "UCL-PO (L) W",
+      "uefaRanking": 75,
+      "homeOpponents": {
+        "1": "Liverpool",
+        "2": "Feyenoord",
+        "3": "PSV",
+        "4": "Kairat Almaty"
+      },
+      "awayOpponents": {
+        "1": "Man City",
+        "2": "Benfica",
+        "3": "Shakhtar",
+        "4": "Sheriff"
+      },
+      "assocCount": {
+        "ENG": 2,
+        "POR": 1,
+        "NED": 2,
+        "UKR": 1,
+        "KAZ": 1,
+        "MDA": 1
+      },
+      "possibleHomeOpponents": {
+        "1": [],
+        "2": [],
+        "3": [],
+        "4": []
+      },
+      "possibleAwayOpponents": {
+        "1": [],
+        "2": [],
+        "3": [],
+        "4": []
+      }
+    },
+    {
+      "id": "59324",
+      "name": "Newcastle",
+      "fullName": "Newcastle United FC",
+      "shortName": "NEW",
+      "association": "ENG",
+      "pot": 4,
+      "entry": "4th",
+      "uefaRanking": 79,
+      "homeOpponents": {
+        "1": "Real Madrid",
+        "2": "Club Brugge",
+        "3": "Copenhagen",
+        "4": "Ilves"
+      },
+      "awayOpponents": {
+        "1": "Roma",
+        "2": "Feyenoord",
+        "3": "Sporting CP",
+        "4": "Spartak Moskva"
+      },
+      "assocCount": {
+        "ITA": 1,
+        "ESP": 1,
+        "NED": 1,
+        "BEL": 1,
+        "POR": 1,
+        "DEN": 1,
+        "FIN": 1,
+        "RUS": 1
+      },
+      "possibleHomeOpponents": {
+        "1": [],
+        "2": [],
+        "3": [],
+        "4": []
+      },
+      "possibleAwayOpponents": {
+        "1": [],
+        "2": [],
+        "3": [],
+        "4": []
+      }
+    },
+    {
+      "id": "50162",
+      "name": "Partizan",
+      "fullName": "FK Partizan Beograd",
+      "shortName": "PAR",
+      "association": "SRB",
+      "pot": 4,
+      "entry": "UCL-PO (L) W",
+      "uefaRanking": 85,
+      "homeOpponents": {
+        "1": "Bayern München",
+        "2": "Arsenal",
+        "3": "Galatasaray",
+        "4": "Pafos"
+      },
+      "awayOpponents": {
+        "1": "Inter",
+        "2": "Barcelona",
+        "3": "Copenhagen",
+        "4": "Ilves"
+      },
+      "assocCount": {
+        "ITA": 1,
+        "GER": 1,
+        "ESP": 1,
+        "ENG": 1,
+        "DEN": 1,
+        "TUR": 1,
+        "CYP": 1,
+        "FIN": 1
+      },
+      "possibleHomeOpponents": {
+        "1": [],
+        "2": [],
+        "3": [],
+        "4": []
+      },
+      "possibleAwayOpponents": {
+        "1": [],
+        "2": [],
+        "3": [],
+        "4": []
+      }
+    },
+    {
+      "id": "69606",
+      "name": "Sheriff",
+      "fullName": "FC Sheriff Tiraspol",
+      "shortName": "SHE",
+      "association": "MDA",
+      "pot": 4,
+      "entry": "UCL-PO (L) W",
+      "uefaRanking": 88,
+      "homeOpponents": {
+        "1": "B. Dortmund",
+        "2": "Barcelona",
+        "3": "Shakhtar",
+        "4": "Athletic Club"
+      },
+      "awayOpponents": {
+        "1": "Paris",
+        "2": "Arsenal",
+        "3": "Marseille",
+        "4": "Baník Ostrava"
+      },
+      "assocCount": {
+        "FRA": 2,
+        "GER": 1,
+        "ENG": 1,
+        "ESP": 2,
+        "UKR": 1,
+        "CZE": 1
+      },
+      "possibleHomeOpponents": {
+        "1": [],
+        "2": [],
+        "3": [],
+        "4": []
+      },
+      "possibleAwayOpponents": {
+        "1": [],
+        "2": [],
+        "3": [],
+        "4": []
+      }
+    },
+    {
+      "id": "50068",
+      "name": "Spartak Moskva",
+      "fullName": "FC Spartak Moskva",
+      "shortName": "SPA",
+      "association": "RUS",
+      "pot": 4,
+      "entry": "UCL-PO (C) W",
+      "uefaRanking": 137,
+      "homeOpponents": {
+        "1": "Chelsea",
+        "2": "Atleti",
+        "3": "Ajax",
+        "4": "Newcastle"
+      },
+      "awayOpponents": {
+        "1": "Real Madrid",
+        "2": "Club Brugge",
+        "3": "Celtic",
+        "4": "Kairat Almaty"
+      },
+      "assocCount": {
+        "ESP": 2,
+        "ENG": 2,
+        "BEL": 1,
+        "SCO": 1,
+        "NED": 1,
+        "KAZ": 1
+      },
+      "possibleHomeOpponents": {
+        "1": [],
+        "2": [],
+        "3": [],
+        "4": []
+      },
+      "possibleAwayOpponents": {
+        "1": [],
+        "2": [],
+        "3": [],
+        "4": []
+      }
+    },
+    {
+      "id": "2609532",
+      "name": "Pafos",
+      "fullName": "Pafos FC",
+      "shortName": "PAF",
+      "association": "CYP",
+      "pot": 4,
+      "entry": "UCL-PO (C) W",
+      "uefaRanking": 144,
+      "homeOpponents": {
+        "1": "Inter",
+        "2": "Juventus",
+        "3": "Celtic",
+        "4": "Baník Ostrava"
+      },
+      "awayOpponents": {
+        "1": "Chelsea",
+        "2": "Man Utd",
+        "3": "Ajax",
+        "4": "Partizan"
+      },
+      "assocCount": {
+        "ENG": 2,
+        "ITA": 2,
+        "NED": 1,
+        "SCO": 1,
+        "CZE": 1,
+        "SRB": 1
+      },
+      "possibleHomeOpponents": {
+        "1": [],
+        "2": [],
+        "3": [],
+        "4": []
+      },
+      "possibleAwayOpponents": {
+        "1": [],
+        "2": [],
+        "3": [],
+        "4": []
+      }
+    },
+    {
+      "id": "51886",
+      "name": "Baník Ostrava",
+      "fullName": "FC Baník Ostrava",
+      "shortName": "BAN",
+      "association": "CZE",
+      "pot": 4,
+      "entry": "UCL-PO (C) W",
+      "uefaRanking": 168,
+      "homeOpponents": {
+        "1": "Roma",
+        "2": "Leverkusen",
+        "3": "Sporting CP",
+        "4": "Sheriff"
+      },
+      "awayOpponents": {
+        "1": "B. Dortmund",
+        "2": "Atleti",
+        "3": "Napoli",
+        "4": "Pafos"
+      },
+      "assocCount": {
+        "GER": 2,
+        "ITA": 2,
+        "ESP": 1,
+        "POR": 1,
+        "MDA": 1,
+        "CYP": 1
+      },
+      "possibleHomeOpponents": {
+        "1": [],
+        "2": [],
+        "3": [],
+        "4": []
+      },
+      "possibleAwayOpponents": {
+        "1": [],
+        "2": [],
+        "3": [],
+        "4": []
+      }
+    },
+    {
+      "id": "79970",
+      "name": "Kairat Almaty",
+      "fullName": "FC Kairat Almaty",
+      "shortName": "KAI",
+      "association": "KAZ",
+      "pot": 4,
+      "entry": "1st",
+      "uefaRanking": 266,
+      "homeOpponents": {
+        "1": "Man City",
+        "2": "Benfica",
+        "3": "Marseille",
+        "4": "Spartak Moskva"
+      },
+      "awayOpponents": {
+        "1": "Liverpool",
+        "2": "Leverkusen",
+        "3": "PSV",
+        "4": "Athletic Club"
+      },
+      "assocCount": {
+        "ENG": 2,
+        "GER": 1,
+        "POR": 1,
+        "NED": 1,
+        "FRA": 1,
+        "ESP": 1,
+        "RUS": 1
+      },
+      "possibleHomeOpponents": {
+        "1": [],
+        "2": [],
+        "3": [],
+        "4": []
+      },
+      "possibleAwayOpponents": {
+        "1": [],
+        "2": [],
+        "3": [],
+        "4": []
+      }
+    },
+    {
+      "id": "2602511",
+      "name": "Ilves",
+      "fullName": "Ilves Tampere",
+      "shortName": "ILV",
+      "association": "FIN",
+      "pot": 4,
+      "entry": "UCL-PO (C) W",
+      "uefaRanking": 348,
+      "homeOpponents": {
+        "1": "Paris",
+        "2": "Man Utd",
+        "3": "Napoli",
+        "4": "Partizan"
+      },
+      "awayOpponents": {
+        "1": "Bayern München",
+        "2": "Juventus",
+        "3": "Galatasaray",
+        "4": "Newcastle"
+      },
+      "assocCount": {
+        "GER": 1,
+        "FRA": 1,
+        "ITA": 2,
+        "ENG": 2,
+        "TUR": 1,
+        "SRB": 1
+      },
+      "possibleHomeOpponents": {
+        "1": [],
+        "2": [],
+        "3": [],
+        "4": []
+      },
+      "possibleAwayOpponents": {
+        "1": [],
+        "2": [],
+        "3": [],
+        "4": []
+      }
+    }
+  ]
+}

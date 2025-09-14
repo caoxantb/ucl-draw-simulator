@@ -5,7 +5,7 @@ import Link from "next/link";
 
 export default function Teams() {
   return (
-    <div className="bg-[url(/png/bg/ucl-bg-2.png)] bg-cover font-champions px-[10%]">
+    <div className="bg-[url(/png/bg/ucl-bg-2.png)] bg-fixed bg-cover font-champions px-[10%]">
       <div className="relative z-10 min-h-screen flex flex-col items-center gap-2 pt-20">
         <h1 className="scroll-m-20 uppercase text-center text-6xl font-extrabold tracking-tight text-white">
           Teams

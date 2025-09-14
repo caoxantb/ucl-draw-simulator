@@ -1,9 +1,9 @@
 "use client";
 
 import DrawingBalls from "@/app/components/draw/DrawingBalls";
+import PotResultSheet from "@/app/components/draw/PotResultSheet";
 import TeamDialog from "@/app/components/draw/TeamDialog";
 import TeamList from "@/app/components/draw/TeamList";
-import TeamSheet from "@/app/components/draw/TeamSheet";
 import { pathsAtom, teamsAtom } from "@/app/store/draw";
 import {
   calculatePossibleOpponents,
@@ -31,6 +31,7 @@ export default function PotDrawSingleTeam({
   const [allTeams, setAllTeams] = useAtom(teamsAtom);
   const [safeCandidates, setSafeCandidates] = useState<string[]>([]);
   const [dialogOpen, setDialogOpen] = useState(false);
+  const [sheetOpen, setSheetOpen] = useState(false);
   const [pickedTeam, setPickedTeam] = useState({
     fullName: "",
     association: "",
@@ -47,7 +48,8 @@ export default function PotDrawSingleTeam({
     setAllTeams((prev) => {
       const newAllTeams = calculatePossibleOpponents(prev, pot);
       const newSafeCandidates = getSafeCandidates(
-        newAllTeams[pot],
+        newAllTeams,
+        pot,
         team?.name || "",
         opponentPot,
         homeAwayStatus
@@ -120,13 +122,14 @@ export default function PotDrawSingleTeam({
           pickTeams={pickTeams}
           shuffleTeams={shuffleTeams}
           nextPath={nextPath}
+          setSheetOpen={setSheetOpen}
         />
-        {/* <TeamSheet
-          open={open}
-          setOpen={setOpen}
-          pot={Number(pot)}
-          teams={orderedTeams[pot]}
-        /> */}
+        <PotResultSheet
+          open={sheetOpen}
+          setOpen={setSheetOpen}
+          teams={allTeams}
+          pot={pot}
+        />
       </div>
     </>
   );

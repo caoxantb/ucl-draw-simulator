@@ -3,7 +3,7 @@ import Image from "next/image";
 
 export default function Home() {
   return (
-    <div className="relative bg-[url(/png/bg/ucl-bg-4.png)] bg-cover font-champions px-[10%]">
+    <div className="relative bg-[url(/png/bg/ucl-bg-4.png)] bg-fixed bg-cover font-champions px-[10%]">
       <div className="absolute inset-0 bg-black/50 pointer-events-none"></div>
       <div className="relative z-10 min-h-screen flex flex-col items-center gap-2 py-52">
         <Image

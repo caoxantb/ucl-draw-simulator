@@ -13,7 +13,7 @@ interface DrawingBallsProps {
   nextPath: string;
   pickTeams: (idx: number) => void;
   shuffleTeams: () => void;
-  setSheetOpen?: React.Dispatch<React.SetStateAction<boolean>>;
+  setSheetOpen: React.Dispatch<React.SetStateAction<boolean>>;
 }
 
 export default function DrawingBalls({
@@ -168,7 +168,7 @@ export default function DrawingBalls({
           </Link>
         )}
         <button
-          onClick={() => setSheetOpen && setSheetOpen(true)}
+          onClick={() => setSheetOpen(true)}
           className="w-full mt-0 bg-[#F853AF] text-white border-2 border-[#F853AF] text-2xl px-4 py-2 cursor-pointer 
                     rounded transition-all duration-300 hover:bg-transparent hover:text-white hover:border-white
                     disabled:bg-gray-400 disabled:border-gray-400 disabled:text-gray-200 disabled:cursor-not-allowed"

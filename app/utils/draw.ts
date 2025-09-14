@@ -1,6 +1,29 @@
 import { Team } from "../types/teams";
 import { LinkedList } from "./linkedList";
 
+const getTeamsByAssocViceVersa = (allTeams: {
+  1: Team[];
+  2: Team[];
+  3: Team[];
+  4: Team[];
+}) => {
+  const teamsByAssoc: { [key: string]: string[] } = {};
+  const assocByTeams: { [key: string]: string } = {};
+
+  for (let pot of Object.values(allTeams)) {
+    for (let team of pot) {
+      teamsByAssoc[team.association] = [
+        ...(teamsByAssoc[team.association] || []),
+        team.name,
+      ];
+
+      assocByTeams[team.name] = team.association;
+    }
+  }
+
+  return { teamsByAssoc, assocByTeams };
+};
+
 export const shuffle = (array: string[]) => {
   const newArray = array.slice(); // create a shallow copy
   for (let i = newArray.length - 1; i > 0; i--) {
@@ -53,11 +76,20 @@ const hallCheck = (adj: { [key: string]: string[] }) => {
 };
 
 export const getSafeCandidates = (
-  teams: Team[],
+  allTeams: {
+    1: Team[];
+    2: Team[];
+    3: Team[];
+    4: Team[];
+  },
+  pot: 1 | 2 | 3 | 4,
   a: string,
   opponentPot: 1 | 2 | 3 | 4,
   homeAwayStatus: string
 ) => {
+  const { teamsByAssoc, assocByTeams } = getTeamsByAssocViceVersa(allTeams);
+
+  const teams = allTeams[pot];
   let adj = teams.reduce((acc: { [key: string]: string[] }, team) => {
     const opponentType =
       homeAwayStatus === "H" ? "homeOpponents" : "awayOpponents";
@@ -76,6 +108,25 @@ export const getSafeCandidates = (
   const safe = [];
 
   for (let c of candidates) {
+    const assoc = assocByTeams[c];
+
+    if (teamsByAssoc[assoc].length > 4) {
+      const ns = Object.values(allTeams).map(
+        (ts) => ts.filter((t) => t.association === assoc).length
+      );
+      const j = ns.reduce((acc, cur, idx) => {
+        if (idx < opponentPot - 1) {
+          acc += cur;
+        }
+        return acc;
+      }, 0);
+
+      const k = teams.filter((t) => t.assocCount[assoc] === 2).length;
+
+      if (9 - ns[pot - 1] - k - 1 < 2 && j <= teamsByAssoc[assoc].length / 2)
+        continue;
+    }
+
     let testAdj = cloneAdj(adj);
 
     testAdj = Object.fromEntries(
